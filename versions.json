@@ -4,7 +4,7 @@
       "tag": "v6.1.0"
     },
     "v6-nightly": {
-      "tag": "v6.1.0-nightly.20261205"
+      "tag": "v6.1.0-nightly.20261206"
     }
   },
   "releases": {
@@ -76,8 +76,8 @@
       },
       "npmDepsHash": "sha256-pC06xIxjwqOSgEQJihpR9H/fkRLNhlN9KHWh1eJhRbE="
     },
-    "v6.1.0-nightly.20261205": {
-      "version": "6.1.0-nightly.20261205",
+    "v6.1.0-nightly.20261206": {
+      "version": "6.1.0-nightly.20261206",
       "noirVersion": "1.0.0-rc.3",
       "foundryVersion": "1.8.5",
       "systems": {
@@ -115,34 +115,34 @@
       "npm": {
         "aztec": {
           "package": "@aztec-labs/aztec",
-          "version": "6.1.0-nightly.20261205"
+          "version": "6.1.0-nightly.20261206"
         },
         "cliWallet": {
           "package": "@aztec-labs/cli-wallet",
-          "version": "6.1.0-nightly.20261205"
+          "version": "6.1.0-nightly.20261206"
         },
         "noirContractsJs": {
-          "url": "https://registry.npmjs.org/@aztec-labs/noir-contracts.js/-/noir-contracts.js-6.1.0-nightly.20261205.tgz",
-          "hash": "sha512-cv5GqXkmSWpDvZUMk8+LQsm2h0gxqeWHuHxoadTFEE36gjAiUMPWf+KBYXSz3vUHDGw2LMXi0Lz7HfVZUPCS2Q=="
+          "url": "https://registry.npmjs.org/@aztec-labs/noir-contracts.js/-/noir-contracts.js-6.1.0-nightly.20261206.tgz",
+          "hash": "sha512-FPJ8uIs8UO1kNG1jIFRUQtJo8ireqqVLSxVbWnjeXLcwdIXsDt0U8nLzT3rTRNUkhZ+fX9vqYTyEyAIGl2w/gg=="
         },
         "noirTestContractsJs": {
-          "url": "https://registry.npmjs.org/@aztec-labs/noir-test-contracts.js/-/noir-test-contracts.js-6.1.0-nightly.20261205.tgz",
-          "hash": "sha512-k8rU6nkSXhpcO50tS4dwSLf6mVfwrGk8Ml/p6gEN9NYvqn1f9ttW74EQ2EOhuQjHsiBHqSAxWikT7BVKNdXN5A=="
+          "url": "https://registry.npmjs.org/@aztec-labs/noir-test-contracts.js/-/noir-test-contracts.js-6.1.0-nightly.20261206.tgz",
+          "hash": "sha512-NZZl7+t93IkPTwrEJTVfkbC2vBxD6lY94e0gOv2MJF0oKDG6XmhfstcXzfeROAnW+3oUwsAisnnHMLLNSMNXog=="
         },
         "protocolContracts": {
-          "url": "https://registry.npmjs.org/@aztec-labs/protocol-contracts/-/protocol-contracts-6.1.0-nightly.20261205.tgz",
-          "hash": "sha512-jOSbzikjJJ0bcyrhjMN/UA8dysZMkeUvaeYWKLw8IdSGCsc7xPYjOLAmUpYbto/6brHfcFTwGA2Syw/Rb0J2cg=="
+          "url": "https://registry.npmjs.org/@aztec-labs/protocol-contracts/-/protocol-contracts-6.1.0-nightly.20261206.tgz",
+          "hash": "sha512-rtbXkK3gUZYasiAaxultEKY32YzrFkb4DWf2HbTYa1lZEaEm1P7GlGumjXXWVoYHJjBv1p1rplTmQyKTtTV2+w=="
         },
         "bbJs": {
           "package": "@aztec-foundation/bb.js",
-          "version": "6.1.0-nightly.20261205"
+          "version": "6.1.0-nightly.20261206"
         },
         "l1Artifacts": {
-          "url": "https://registry.npmjs.org/@aztec-foundation/l1-artifacts/-/l1-artifacts-6.1.0-nightly.20261205.tgz",
-          "hash": "sha512-pcpHtiv35XE7f95ktr30uVTPXP7JyYRVo2SuHRZbO1GiuJsHeLnVC7fmd4kIP7pIaXRio/dD+miDZu5rjFA7Tg=="
+          "url": "https://registry.npmjs.org/@aztec-foundation/l1-artifacts/-/l1-artifacts-6.1.0-nightly.20261206.tgz",
+          "hash": "sha512-ck8O47piZ8CUTZeNIftXipTLqoaNN00SOsvMUjBbvbOvYb2cqnCP9oF0lBbu5fY9dRINLMH89yY+pwNhTLw/IA=="
         }
       },
-      "npmDepsHash": "sha256-6/jnmWdw5f67vVQYnDpQIgn3uK9LUI7D9totTKKJcNY="
+      "npmDepsHash": "sha256-vTQRgmpRvKHwrTrojBgX8XleFy7C5a+syuXwY/7jinA="
     }
   }
 }
