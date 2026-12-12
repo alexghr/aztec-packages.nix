@@ -1,0 +1,11 @@
+{
+  "name": "aztec-node-runtime",
+  "version": "6.2.0-nightly.20261211",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@aztec-labs/aztec": "6.2.0-nightly.20261211",
+    "@aztec-foundation/bb.js": "6.2.0-nightly.20261211",
+    "@aztec-labs/cli-wallet": "6.2.0-nightly.20261211"
+  }
+}
