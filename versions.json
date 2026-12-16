@@ -1,81 +1,13 @@
 {
   "channels": {
     "v6": {
-      "tag": "v6.1.0"
+      "tag": "v6.2.0"
     },
     "v6-nightly": {
       "tag": "v6.2.0-nightly.20261215"
     }
   },
   "releases": {
-    "v6.1.0": {
-      "version": "6.1.0",
-      "noirVersion": "1.0.0-rc.3",
-      "foundryVersion": "1.8.5",
-      "systems": {
-        "x86_64-linux": {
-          "noir": {
-            "url": "https://github.com/noir-lang/noir/releases/download/v1.0.0-rc.3/noir-x86_64-unknown-linux-gnu.tar.gz",
-            "hash": "sha256-V5Ldlir84e7YNFcPldn3LMSgnUXNhG07gLelc5JzKXM="
-          },
-          "foundry": {
-            "url": "https://github.com/foundry-rs/foundry/releases/download/v1.8.5/foundry_v1.8.5_linux_amd64.tar.gz",
-            "hash": "sha256-bGb/zFX6QkkZdyG6owmLwggBTqHYqgSy7VCsa8z/siY="
-          }
-        },
-        "aarch64-linux": {
-          "noir": {
-            "url": "https://github.com/noir-lang/noir/releases/download/v1.0.0-rc.3/noir-aarch64-unknown-linux-gnu.tar.gz",
-            "hash": "sha256-mL5HzWsqgfOFfAKazYKY/VkO6+sVPvUeHcbxDJc+AOk="
-          },
-          "foundry": {
-            "url": "https://github.com/foundry-rs/foundry/releases/download/v1.8.5/foundry_v1.8.5_linux_arm64.tar.gz",
-            "hash": "sha256-W9zj2t6Lbwpl1PzPaQhCau5JBamIsI3OedCnL+dJgxA="
-          }
-        },
-        "aarch64-darwin": {
-          "noir": {
-            "url": "https://github.com/noir-lang/noir/releases/download/v1.0.0-rc.3/noir-aarch64-apple-darwin.tar.gz",
-            "hash": "sha256-RBV0Q1Gcjt6aLffmpO5ROz1J75/dV3TEMxH+bzKIelk="
-          },
-          "foundry": {
-            "url": "https://github.com/foundry-rs/foundry/releases/download/v1.8.5/foundry_v1.8.5_darwin_arm64.tar.gz",
-            "hash": "sha256-VgSXKOJeRKYcfy5JQ4AjsIkMtFhQ/8t8iC+QzZmLr4M="
-          }
-        }
-      },
-      "npm": {
-        "aztec": {
-          "package": "@aztec-labs/aztec",
-          "version": "6.1.0"
-        },
-        "cliWallet": {
-          "package": "@aztec-labs/cli-wallet",
-          "version": "6.1.0"
-        },
-        "noirContractsJs": {
-          "url": "https://registry.npmjs.org/@aztec-labs/noir-contracts.js/-/noir-contracts.js-6.1.0.tgz",
-          "hash": "sha512-egu2a0f0kCpjyoGKr8ELLLxRqX2xjCY7oizjZ+gC9Uhqa5JeEHpCYAO9t2tMI9X/9IrNGj8gPF2YXgsmW6yO6A=="
-        },
-        "noirTestContractsJs": {
-          "url": "https://registry.npmjs.org/@aztec-labs/noir-test-contracts.js/-/noir-test-contracts.js-6.1.0.tgz",
-          "hash": "sha512-l/OLiGcthLy0h+tPzJFgB1yIY/pBmhApRSikSHfKFXEBQ32X7Sv3CCFTY/M2jl5C7FLdodFAMtSbBeJQVlCgXw=="
-        },
-        "protocolContracts": {
-          "url": "https://registry.npmjs.org/@aztec-labs/protocol-contracts/-/protocol-contracts-6.1.0.tgz",
-          "hash": "sha512-pxoIqXgKds2jOacSgCdBg4NOGdNKHUoIbUng0pctZBjJilOE6d9xu3SaPFixTe3Vu7A3mk7MU0wIn05gYWTpgg=="
-        },
-        "bbJs": {
-          "package": "@aztec-foundation/bb.js",
-          "version": "6.1.0"
-        },
-        "l1Artifacts": {
-          "url": "https://registry.npmjs.org/@aztec-foundation/l1-artifacts/-/l1-artifacts-6.1.0.tgz",
-          "hash": "sha512-s52xhWfp4v1+OGu+4mwYQwp/hYRqEkIEWmfNoeDq+EU48nih7cyPc/Xls9rae6Rfh94GJQdqOGuocjUnd2u6rg=="
-        }
-      },
-      "npmDepsHash": "sha256-pC06xIxjwqOSgEQJihpR9H/fkRLNhlN9KHWh1eJhRbE="
-    },
     "v6.2.0-nightly.20261215": {
       "version": "6.2.0-nightly.20261215",
       "noirVersion": "1.0.0",
@@ -143,6 +75,74 @@
         }
       },
       "npmDepsHash": "sha256-aOH3r7vn7/xSpozga4+X2CKiYX1zy2xFcF+EyBdxeyg="
+    },
+    "v6.2.0": {
+      "version": "6.2.0",
+      "noirVersion": "1.0.0",
+      "foundryVersion": "1.8.5",
+      "systems": {
+        "x86_64-linux": {
+          "noir": {
+            "url": "https://github.com/noir-lang/noir/releases/download/v1.0.0/noir-x86_64-unknown-linux-gnu.tar.gz",
+            "hash": "sha256-pi9bRKbbjKjwwg+EGqeI6lZ3blqvLr1nLALc85eQEmQ="
+          },
+          "foundry": {
+            "url": "https://github.com/foundry-rs/foundry/releases/download/v1.8.5/foundry_v1.8.5_linux_amd64.tar.gz",
+            "hash": "sha256-bGb/zFX6QkkZdyG6owmLwggBTqHYqgSy7VCsa8z/siY="
+          }
+        },
+        "aarch64-linux": {
+          "noir": {
+            "url": "https://github.com/noir-lang/noir/releases/download/v1.0.0/noir-aarch64-unknown-linux-gnu.tar.gz",
+            "hash": "sha256-tK1lIaWAxXZUjx/IJA1/KyRatWmp6N3jPsDda4zVUFY="
+          },
+          "foundry": {
+            "url": "https://github.com/foundry-rs/foundry/releases/download/v1.8.5/foundry_v1.8.5_linux_arm64.tar.gz",
+            "hash": "sha256-W9zj2t6Lbwpl1PzPaQhCau5JBamIsI3OedCnL+dJgxA="
+          }
+        },
+        "aarch64-darwin": {
+          "noir": {
+            "url": "https://github.com/noir-lang/noir/releases/download/v1.0.0/noir-aarch64-apple-darwin.tar.gz",
+            "hash": "sha256-rCFm/Ab+KJ/SUk+eudoihVAVnJduiMEBO/xtDgtKIwk="
+          },
+          "foundry": {
+            "url": "https://github.com/foundry-rs/foundry/releases/download/v1.8.5/foundry_v1.8.5_darwin_arm64.tar.gz",
+            "hash": "sha256-VgSXKOJeRKYcfy5JQ4AjsIkMtFhQ/8t8iC+QzZmLr4M="
+          }
+        }
+      },
+      "npm": {
+        "aztec": {
+          "package": "@aztec-labs/aztec",
+          "version": "6.2.0"
+        },
+        "cliWallet": {
+          "package": "@aztec-labs/cli-wallet",
+          "version": "6.2.0"
+        },
+        "noirContractsJs": {
+          "url": "https://registry.npmjs.org/@aztec-labs/noir-contracts.js/-/noir-contracts.js-6.2.0.tgz",
+          "hash": "sha512-zzQBhGoXE+MKIFO+BuVGCG8nY+GP0OudrvdcpZMSJWe6X/4r4oPLqOCnZip0USQg+NfJkbKyOEBexX3Ee5sdPQ=="
+        },
+        "noirTestContractsJs": {
+          "url": "https://registry.npmjs.org/@aztec-labs/noir-test-contracts.js/-/noir-test-contracts.js-6.2.0.tgz",
+          "hash": "sha512-3NmtszcUJ67r0701ufDHxLpTqYAgDx2Cg4SkmpVznKgp2phjozjEEhOvWIcFGOj0gtWDZpS/NBTQpeID3qijIg=="
+        },
+        "protocolContracts": {
+          "url": "https://registry.npmjs.org/@aztec-labs/protocol-contracts/-/protocol-contracts-6.2.0.tgz",
+          "hash": "sha512-qsyykW0kZMwymhw1wg0V/dUgzsDfCHfSX41FhIwCKHBspAnuoUKiJTPlzl4GVLzZeWW0f4lhG5tNv2H3X5KqJg=="
+        },
+        "bbJs": {
+          "package": "@aztec-foundation/bb.js",
+          "version": "6.2.0"
+        },
+        "l1Artifacts": {
+          "url": "https://registry.npmjs.org/@aztec-foundation/l1-artifacts/-/l1-artifacts-6.2.0.tgz",
+          "hash": "sha512-TbmdA9u02QnHTblD2igAgkVG6eLo4D6TA2bXBLU8o6XlPV82R+a+9H5JsdugIbMbFw5FjN2jx72AaZhWSutq8Q=="
+        }
+      },
+      "npmDepsHash": "sha256-LL4QGEF0Ytq2H1kYtPkxyUWwrTZOFQ62TmLyDbh3bQE="
     }
   }
 }
